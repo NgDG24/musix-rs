@@ -5,7 +5,7 @@
 **Ultra-lightweight, zero-infrastructure desktop music player written in pure Rust.**  
 Spotify-inspired library & discovery · Overglow-inspired Cinema Mode · Powered by YouTube Music.
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/NgDG24/musix-rs/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%20(M1--M4%20%26%20Intel)-0078D6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/NgDG24/musix-rs/releases/latest)
 [![Built With](https://img.shields.io/badge/Built%20With-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black)](#architecture--performance)
 [![Latest Release](https://img.shields.io/github/v/release/NgDG24/musix-rs?style=for-the-badge&color=1DB954&label=Download)](https://github.com/NgDG24/musix-rs/releases/latest)
 [![License](https://img.shields.io/badge/License-Proprietary%20(Free%20to%20Test)-4B5563?style=for-the-badge)](LICENSE)
@@ -71,15 +71,26 @@ Switch smoothly into full-screen **Cinema Mode** with real `cubic-bezier` transi
 
 ## Quick Start
 
+### Windows (x64)
 1. Go to the [**Releases**](https://github.com/NgDG24/musix-rs/releases/latest) page and download **`musix-rs.exe`**.
 2. Double-click **`musix-rs.exe`** to launch directly (no terminal window, no installation required).
    - *Optional*: If Windows SmartScreen displays a prompt for unsigned indie executables, click **More info → Run anyway**.
-3. *(Recommended for full-length seeking on all YouTube tracks)*: Place [`yt-dlp.exe`](https://github.com/yt-dlp/yt-dlp/releases) in your system `PATH` or in the same folder as `musix-rs.exe`. Musix-RS invokes it silently on-demand with **0 MB background RAM** and automatically falls back to its built-in Rust resolver if unavailable.
+
+### macOS (Apple Silicon M1–M4 & Intel)
+1. Go to the [**Releases**](https://github.com/NgDG24/musix-rs/releases/latest) page and download:
+   - **`Musix-RS-macos-apple-silicon.zip`** (for M1 / M2 / M3 / M4 Macs)
+   - **`Musix-RS-macos-intel.zip`** (for Intel Macs)
+2. Unzip and drag **`Musix-RS.app`** into your **Applications** folder.
+3. Because this is an unsigned indie build, on first launch either **Right-click → Open**, or run once in Terminal:
+   ```bash
+   xattr -cr /Applications/Musix-RS.app
+   ```
 
 ### System Requirements
-- **OS**: Windows 10 / Windows 11 (64-bit, `x86_64`)
+- **Windows**: Windows 10 / 11 (64-bit, `x86_64`)
+- **macOS**: macOS 12 Monterey or newer (Apple Silicon & Intel)
 - **RAM**: 32 MB free
-- **Disk**: ~20 MB (plus optional offline cache up to 500 MB in `%APPDATA%\musix-rs`)
+- **Disk**: ~20 MB (plus automatic rotating SSD stream cache & optional offline cache)
 
 ---
 
